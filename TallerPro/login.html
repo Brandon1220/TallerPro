@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Login</title>
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <main class="app">
+            <h1>TallerPro</h1>
+
+            <section class="hero">
+                <img src="mecanico.avif" alt="Mecánico">
+            </section>
+
+            <form id="loginForm" class="form">
+                <div class="input-group">
+                    <input
+                    type="text"
+                    id="usuario"
+                    class="input"
+                    placeholder="Usuario"
+                    required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <input
+                    type="password"
+                    id="password"
+                    class="input"
+                    placeholder="Contraseña"
+                    required
+                    >
+                </div>
+
+                <button type="submit" class="btn-login">
+                    Iniciar Sesión
+                </button>
+
+                <p>
+                    ¿No tienes cuenta?
+                    <a href="registro.html" style="color: red;">
+                        Regístrate
+                    </a>
+                </p>
+            </form>
+        </main>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/login.js"></script>
+    </body>
+</html>

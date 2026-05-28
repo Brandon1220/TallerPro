@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Editar Cliente</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard">
+            <aside class="sidebar">
+                <h2>TallerPro</h2>
+            </aside>
+
+            <main class="contenido">
+                <h1>Editar Cliente</h1>
+
+                <form id="editarClienteForm" class="form">
+                    <div class="input-group">
+                        <input
+                        type="text"
+                        id="nombre"
+                        class="input"
+                        placeholder="Nombre"
+                        required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="telefono"
+                        class="input"
+                        placeholder="Teléfono"
+                        required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="correo"
+                        class="input"
+                        placeholder="Correo"
+                        >
+                    </div>
+
+                    <button type="submit" class="btn">Guardar Cambios</button>
+                </form>
+            </main>
+        </div>
+
+        <div id="toast" class="toast"></div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/editar-cliente.js"></script>
+    </body>
+</html>

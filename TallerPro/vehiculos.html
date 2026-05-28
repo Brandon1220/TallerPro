@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Vehículos</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard">
+             <!--SIDEBAR-->
+            <div id="sidebarContainer"></div>
+
+            <!--CONTENIDO-->
+            <main class="contenido">
+
+                <div class="flex justify-between items-center mb-20">
+                    <h1>Vehículos</h1>
+                    <a href="nuevo-vehiculo.html" class="btn btn-primary">Nuevo Vehículo</a>
+                </div>
+
+                <!--BUSCADOR-->
+                <div class="input-group">
+                    <input
+                    type="text"
+                    id="buscarVehiculo"
+                    class="input"
+                    placeholder="Buscar vehículo..."
+                    >
+                </div>
+
+                <!--TABLA-->
+                <div class="table-container">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Cliente</th>
+                                <th>Marca</th>
+                                <th>Modelo</th>
+                                <th>Placa</th>
+                                <th>Motor</th>
+                                <th>Agencia?</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaVehiculos"></tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+
+        <div id="toast" class="toast"></div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/vehiculos.js"></script>
+    </body>
+</html>

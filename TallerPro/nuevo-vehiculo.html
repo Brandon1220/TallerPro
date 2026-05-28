@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Nuevo Vehículo</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard">
+            <!--SIDEBAR-->
+            <div id="sidebarContainer"></div>
+
+            <!--CONTENIDO-->
+            <main class="contenido">
+                <h1>Nuevo Vehículo</h1>
+
+                <!--FORMULARIOS-->
+                <form id="vehiculoForm" class="form">
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="marca"
+                        class="input"
+                        placeholder="Marca"
+                        required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input
+                        type="text"
+                        id="modelo"
+                        class="input"
+                        placeholder="Modelo"
+                        required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="placa"
+                        class="input"
+                        placeholder="Placa"
+                        required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="motor"
+                        class="input"
+                        placeholder="Motor"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="esAgencia"
+                        class="input"
+                        placeholder="¿Es de Agencia?"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <select id="clienteVehiculo" class="input" required></select>
+                    </div>
+
+                    <button type="submit" class="btn">Guardar Vehículo</button>
+                </form>
+            </main>
+        </div>
+
+        <div id="toast" class="toast"></div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/nuevo-vehiculo.js"></script>
+    </body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale1.0">
+
+        <title>Registro</title>
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <main class="app">
+            <h1>Registro</h1>
+
+            <form id="registroForm" class="form">
+                <div class="input-group">
+                    <input
+                    type="text"
+                    id="nuevoUsuario"
+                    class="input"
+                    placeholder="Usuario"
+                    required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <input
+                    type="password"
+                    id="nuevoPassword"
+                    class="input"
+                    placeholder="Contraseña"
+                    required
+                    >
+                </div>
+
+                <button type="submit" class="btn-login">
+                    Crear Cuenta
+                </button>
+
+                <p class="registro">
+                    <a href="login.html">
+                        Volver al login
+                    </a>
+                </p>
+            </form>
+        </main>
+        <div type="toast" class="toast"></div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/registro.js"></script>
+    </body>
+</html>

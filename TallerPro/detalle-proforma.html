@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle Proforma</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <div id="sidebarContainer"></div>
+
+        <main class="contenido">
+            <div class="flex justify-between items-center mb-20">
+                <h1>Detalle Proforma</h1>
+                <button id="descargarPDF" class="btn btn-primary">Descargar PDF</button>
+                <a href="proformas.html" class="btn btn-danger">Volver</a>
+            </div>
+
+            <!--INFO-->
+            <div class="card">
+                <h2 id="clienteNombre"></h2>
+                <p id="vehiculoInfo"></p>
+                <p id="fechaProforma"></p>
+            </div>
+
+            <!--TABLA-->
+            <div class="table-container mt-20">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Artículo</th>
+                            <th>Precio</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tablaDetalle"></tbody>
+                </table>
+            </div>
+
+            <!--TOTALES-->
+            <div class="card mt-20">
+                <div class="flex justify-between">
+                    <h2>Mano de Obra</h2>
+                    <h2 id="manoObra"></h2>
+                </div>
+
+                <div class="flex justify-between mt-20">
+                    <h1>Total</h1>
+                    <h1 id="totalFinal"></h1>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+    <script src="js/helpers.js"></script>
+    <script src="js/sidebar.js"></script>
+    <script src="js/detalle-proforma.js"></script>    
+</body>
+</html>

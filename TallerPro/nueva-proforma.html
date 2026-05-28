@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Nueva Proforma</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard">
+            <!--SIDEBAR-->
+            <div id="sidebarContainer"></div>
+
+            <!--CONTENIDO-->
+            <main class="contenido">
+                <div class="flex justify-between items-center mb-20">
+                    <h1>Nueva Proforma</h1>
+                    <a href="proformas.html" class="btn btn-danger">Volver</a>
+                </div>
+
+                <!--FORMULARIOS-->
+                <div class="card">
+                    <form id="proformaForm" class="form">
+                        <div class="input-group">
+                            <label>Cliente</label>
+                            <select id="clienteProforma"><option value="">Seleccionar Cliente</option></select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Vehiculo</label>
+                            <select id="vehiculoProforma"><option value="">Seleccionar Vehículo</option></select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Mano de Obra</label>
+                            <input 
+                            type="number"
+                            id="manoObra"
+                            class="input"
+                            placeholder="0"
+                            >
+                        </div>
+                    </form>
+
+                    <div class="card mt-20">
+                        <div class="flex justify-between items-center mb-20">
+                            <h2>Artículos</h2>
+                            <button id="agregarArticulo" class="btn btn-primary" type="button">Agregar</button>
+                        </div>
+
+                        <div class="table-container">
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Artículo</th>
+                                        <th>Precio</th>
+                                        <th>Cantidad</th>
+                                        <th>Subtotal</th>
+                                        <th>Acciones</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="tablaItems"></tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="card mt-20">
+                        <div class="flex justify-between items-center">
+                            <h2>Total</h2>
+                            <h2 id="totalProforma">Q0</h2>
+                        </div>
+                        <button id="guardarProforma" class="btn btn-primary mt-20">Guardar Proforma</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <div id="toast" class="toast"></div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/nueva-proforma.js"></script>
+    </body>
+</html>

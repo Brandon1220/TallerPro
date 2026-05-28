@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Editar Artículo</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard">
+            <aside class="sidebar">
+                <h2>TallerPro</h2>
+            </aside>
+
+            <main class="contenido">
+                <h1>Editar Artículo</h1>
+
+                <!--FORMULARIOS-->
+                <form id="editarArticuloForm" class="form">
+                    <div class="input-group">
+                        <input 
+                        type="text"
+                        id="codigo"
+                        class="input"
+                        placeholder="Código"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input
+                        type="text"
+                        id="nArticulo"
+                        class="input"
+                        placeholder="Nombre  del artículo"
+                        required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="number"
+                        id="precio"
+                        class="input"
+                        placeholder="Precio"
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <input 
+                        type="number"
+                        id="stock"
+                        class="input"
+                        placeholder="Cantidad"
+                        >
+                    </div>
+
+                    <button type="submit" class="btn">Guardar Artículo</button>
+                </form>
+            </main>
+        </div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/editar-articulo.js"></script>
+    </body>
+</html>

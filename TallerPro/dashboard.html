@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Dashboard</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="dashboard">
+            <!--SIDEBAR-->
+            <div id="sidebarContainer"></div>
+
+            <!--CONTENIDO-->
+            <main class="contenido">
+                <div class="flex justify-between items-center mb-20">
+                    <h1>Dashboard</h1>
+                    <a href="nueva-proforma.html" class="btn btn-primary">Nueva Proforma</a>
+                </div>
+
+                <!--TARJETAS-->
+                <section class="card">
+                    <div class="card">
+                        <h3>Clientes</h3>
+                        <p id="totalClientes">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Vehículos</h3>
+                        <p id="totalVehiculos">0</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Proformas</h3>
+                        <p id="totalProformas">0</p>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <script src="js/helpers.js"></script>
+        <script src="js/toast.js"></script>
+        <script src="js/sidebar.js"></script>
+        <script src="js/dashboard.js"></script>
+    </body>
+</html>
